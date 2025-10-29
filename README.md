@@ -20,8 +20,8 @@ Una aplicación moderna para tomar y compartir notas en equipo, construida con N
 
 ```bash
 # 1. Clonar repositorio
-git clone [tu-repo]
-cd notes-app
+git clone https://github.com/FedericoSavastano/tcp_notes_app/
+cd tcp-notes-app
 
 # 2. Instalar dependencias
 npm install

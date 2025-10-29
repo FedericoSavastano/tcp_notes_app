@@ -47,7 +47,7 @@ brew install supabase/tap/supabase
 
 1. **Clonar el repositorio**
 ```bash
-git clone [tu-repo-url]
+git clone https://github.com/FedericoSavastano/tcp_notes_app/
 cd notes-app
 ```
 
@@ -445,7 +445,7 @@ Si esto fuera a producción, recomendaríamos:
 
 ## 📹 Video Demo
 
-[Aquí incluir link al video de 5-10 minutos]
+https://youtu.be/xrECeBt2J2s?si=mkhNljyTkj3v0E0c
 
 **Contenido del video:**
 1. Registro e inicio de sesión
